@@ -1,58 +1,60 @@
-**Login**
+## Login
 
-Ask your admin for an invite link, set password and log on here. 
+Ask your admin for an invite link, set password and log on. 
 
 <img width="200" alt="image" src="https://github.com/revnandi/em-guide/assets/28865986/f0d7d5fe-ea61-47a9-93c6-b31effb9a560">
 
-**Notifications**
+## Notifications
 
 Every user will receive email notification for:
 
 - _New_ articles;
 - Certain updates (such as new comments) for _subscribed_ articles. 
 
-**Workflow to publish new article**
+## Publish new article
 
 1. Create new _Article_ (under Content Manager).
 
 1. Edit mandatory fields:
    - _Title_: Use English title;
-   - _Origin_: Select your magazine in drop-down list;
    - _Language_: Original language;
    - _URL_: URL of original publication;
    - _Excerpt_: Short English abstract of the publication (note: this is the main teaser for others to share!);
    - _Images_: Add at least one image, typically the feature image of the publication.
+   - _Origin_: Select your magazine in drop-down list;
+
+1. Edit optional fields:
+   - _Attachments_: Add attachment, e.g., with content text, formatting, etc. (max 10MB per upload);
+   - _Articla data (URL)_: Add external resource, e.g., Google Drive link with content data. 
 
 1. Publish the article. 
    - Note: You may want to keep the article as draft as long as needed. 
 
 1. Be ready for sharing requests:
 
-   - Never unsubscribe your own article;
+   - Try not to unsubscribe your own article;
    - If others comment on the article (to ask questions etc.), be responsive;
    - If somebody creates a Translation Request, be proactive (propose translator etc.);
-   - Share raw material to publication as an URL in the _Article Data_ field (e.g., a link to a Google Drive Folder). 
 
-**Workflow to share an article**
+## Share article
 
-1. Check new articles.
-   - Note: You'll be notified. 
+First, check new articles and stay tuned: 
+   - You'll be automatically notified on each new published article;
+   - Subscribe for articles that you're interested in. 
 
-1. To share an article and you _don't need_ a translation:
+### To share an article you _don't need_ a translation for
    - Notify author via new comment;
-   - Use comments to ask the author to provide all necessary article data (via _Article Data_ field);
+   - Use comments to ask the author to provide all necessary article data (via _Attachments_ or _Article Data (URL)_);
    - Once published, add new publication URL under _URLs_;
 
-1. To share an article and you _need_ a translation:
+### To share an article you _do need_ a translation for:
    - Create new _Translation Request_ and in it
       - Select the article subject to translation;
       - Specify target language (the one you're creating a a translation request for);
       - Set _open_ status of the new translation;
-   - Notify author via new comment (in the article);
-   - Discuss and arrange a good translator and decide who will be responsible for managing the translation process;
-   - Use comments to ask the author to provide all necessary article data (via _Article Data_ field);
-   - Once the translation is done: 
-      - Share the translation as an URL under _Translation Data_ (in the translation request);
-      - Update _done_ status of the new translation;
-   - Once published, add new publication URL under _URLs_;
+   - In the Article: Use the comments to discuss and arrange translation details;
+      - For example, pick a good translator and decide who will be responsible for managing the translation process;
+      - Hint: Use the _Translation data (URL)_ and _Attachments_ fields to share translation data (translated article etc.)
+   - In the Translation Request: Once the translation is done: update _done_ status of the new translation;
+   - In the Article: Once the shared content is published, add new publication URL under _URLs_ ;
 
