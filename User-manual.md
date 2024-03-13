@@ -29,6 +29,8 @@ Every user will receive email notification for:
 
 1. Publish the article. 
    - Note: You may want to keep the article as draft as long as needed. 
+   - **IMPORTANT**: AS SOON AS YOUR ORIGINAL ARTICLE IS ONLINE, DO PUBLISH IT PROMPTLY IN THE EMGUIDE TOOL TOO!
+      - Rationale: Other editors will otherwise not learn about the new article and cannot consider it for sharing. 
 
 1. Be ready for sharing requests:
 
